@@ -1,4 +1,4 @@
-import { defineStorageConnector } from "@mailflare/plugin-sdk/platform";
+import { defineStorageConnector } from "@genius/workspace-plugin-sdk/platform";
 
 /** The `BUCKET` binding of the Worker, which is already an R2 bucket. */
 export default defineStorageConnector({
